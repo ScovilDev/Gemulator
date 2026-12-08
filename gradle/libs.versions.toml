@@ -1,5 +1,9 @@
 [versions]
-agp = "8.5.2"
+# AGP 8.7.x ↔ Gradle 8.9 (см. gradle/wrapper/gradle-wrapper.properties):
+# официально совместимая пара, с поддержкой compileSdk 35.
+# НЕ поднимать AGP без поднимания wrapper: Gradle 9 удалил Project.exec(Action),
+# который вызывает AGP 8.x → NoSuchMethodError в NativeModelBuilder.
+agp = "8.7.3"
 kotlin = "2.0.20"
 ksp = "2.0.20-1.0.25"
 composeBom = "2024.09.03"

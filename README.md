@@ -267,11 +267,13 @@ JNI-модуль на C (CMake), заглушки `QemuRuntime`/`AvfRuntime`, RA
 
 **Быстрый старт (нужен Android Studio / SDK 35 + NDK + CMake 3.22):**
 
-Откройте корень репозитория в Android Studio и запустите `:app:assembleDebug`,
-либо локальным Gradle 8.7+:
+Откройте корень репозитория в Android Studio и запустите `:app:assembleDebug`.
+Gradle закреплён wrapper'ом (8.9) — в настройках IDE выберите
+**Use Gradle wrapper** (File → Settings → Build → Gradle), не «bundled/локальный Gradle 9»:
 
 ```bash
-gradle :app:assembleDebug
+./gradlew :app:assembleDebug   # Linux/macOS
+gradlew.bat :app:assembleDebug # Windows
 ```
 
 > Нативная заглушка возвращает `NOT_IMPLEMENTED` для запуска VM до недели 2 плана —
