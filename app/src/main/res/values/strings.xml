@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Droid RAM Lab</string>
+    <string name="dashboard_title">Лаборатория</string>
+    <string name="create_instance">Создать экземпляр</string>
+    <string name="import_image">Импорт ОС</string>
+    <string name="capabilities">Возможности устройства</string>
+    <string name="console_title">ADB-консоль</string>
+    <string name="file_manager_title">Файловый менеджер</string>
+    <string name="warning_data_loss">Это действие может привести к потере данных. Продолжить?</string>
+    <string name="guide_only_badge">Только гид</string>
+    <string name="requires_root_badge">Требует root</string>
+</resources>
